@@ -1,0 +1,6 @@
+@GrpAPI_HostAddress = http://localhost:5096
+
+GET {{GrpAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
